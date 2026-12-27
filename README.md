@@ -26,6 +26,7 @@ processor. It is an early version: try it with copies of a few videos first.
 
 - Your keys are saved encrypted on your Umbrel. Backups don't hold what unlocks them, so after you restore one, you enter
   the keys again.
+- If Firefox on an iPhone or iPad won't connect, use Safari or the Umbrel app.
 - If the drive with your videos was away, connect it and restart the app.
 - Forgot the app's password? In **App settings**, **MediaSleuthID**, **Advanced**, press **Open terminal** and run
   `reset-password`.

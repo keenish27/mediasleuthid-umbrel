@@ -24,7 +24,7 @@ environment:
       commas.
 category: media
 name: MediaSleuthID
-version: "0.1.1"
+version: "0.1.2"
 icon: https://raw.githubusercontent.com/keenish27/mediasleuthid-umbrel/main/mediasleuth-id/icon.png
 tagline: Gives ripped video files their proper names
 description: >-
@@ -41,14 +41,23 @@ description: >-
 
   Backups of your Umbrel hold the app's data, but not what unlocks your keys. After you restore one, enter the keys again.
 releaseNotes: >-
-  The app now shows the name of the folder you picked, instead of "Videos". The setup and folder pages say which folders
-  the app makes, and that it sees nothing outside the folder you gave it.
+  While matching, the app says which show or movie it is working on and what it is doing with each file. Pages update
+  without closing what you opened.
+
+
+  When OpenSubtitles refuses a download or a login, the app says why and how to fix it. It asks for your OpenSubtitles
+  username, not your email address.
+
+
+  Umbrel now opens the app over https directly.
 developer: MediaSleuthID
 website: https://github.com/keenish27/mediasleuthid-umbrel
 dependencies: []
 repo: ""
 support: https://github.com/keenish27/mediasleuthid-umbrel/issues
 port: 8484
+# The app sends plain http on to https, so that the password and the keys are never sent readable.
+requiresHttps: true
 gallery: []
 path: ""
 defaultUsername: ""
