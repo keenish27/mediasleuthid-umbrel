@@ -1,0 +1,28 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: mediasleuth-id_web_1
+      APP_PORT: 8484
+      # The app has a login of its own. Umbrel's guards only the page where that login is made, so that nobody else on
+      # the network can make it first.
+      PROXY_AUTH_WHITELIST: "*"
+      PROXY_AUTH_BLACKLIST: "/account"
+
+  web:
+    image: ghcr.io/keenish27/mediasleuthid:0.1.0@sha256:34fc6a3a1b5bd1b0678633059c4b948fb8075f22d355ee8cd06ca17878b9eb90
+    user: "1000:1000"
+    init: true
+    restart: on-failure
+    stop_grace_period: 1m
+    cpus: 2
+    mem_limit: 2g
+    environment:
+      MEDIASLEUTH_NAME: Umbrel
+      MEDIASLEUTH_HOSTS: ""
+      TZ: Etc/UTC
+    volumes:
+      - ${APP_DATA_DIR}/data/app:/data
+      - ${APP_DATA_DIR}/data/secret:/secret
+      - ${UMBREL_ROOT}/data/storage/downloads:/videos

@@ -1,0 +1,67 @@
+manifestVersion: 2.0
+id: mediasleuth-id
+# No `storage`: moving the app's data to a drive that is shared on the network would share what unlocks the keys.
+folderAccess:
+  - id: umbrel-downloads
+    name: Videos
+    note: >-
+      Choose one folder that holds both your new videos and your library, also on an external drive. In the app you then
+      choose Input and Finished inside it. Within one folder, moves take a moment instead of copying each file.
+    mounts:
+      - service: web
+        targetPath: /videos
+environment:
+  - name: TZ
+    services:
+      - web
+    default: Etc/UTC
+    note: Your time zone, for the times in History and in logs. For example America/New_York.
+  - name: MEDIASLEUTH_HOSTS
+    services:
+      - web
+    note: >-
+      Only if you open the app at an address of your own. Umbrel's own addresses always work. Separate several with
+      commas.
+category: media
+name: MediaSleuthID
+version: "0.1.0"
+icon: https://raw.githubusercontent.com/keenish27/mediasleuthid-umbrel/main/mediasleuth-id/icon.png
+tagline: Gives ripped video files their proper names
+description: >-
+  MediaSleuthID works out which episode or movie each ripped video file is, and shows why. It looks at subtitles in the
+  file, title cards, credits, speech and length. You approve each match, and only then is the file moved to your library
+  under its proper name. Moves can be undone.
+
+
+  First, choose the folder with your videos in this app's settings on Umbrel. Then open the app and create its login.
+
+
+  You need a free TMDB key. A free OpenSubtitles key gives better matches. Both are saved encrypted on your Umbrel.
+
+
+  Backups of your Umbrel hold the app's data, but not what unlocks your keys. After you restore one, enter the keys again.
+releaseNotes: ""
+developer: MediaSleuthID
+website: https://github.com/keenish27/mediasleuthid-umbrel
+dependencies: []
+repo: ""
+support: https://github.com/keenish27/mediasleuthid-umbrel/issues
+port: 8484
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+permissions:
+  - STORAGE_DOWNLOADS
+# The app keeps dated copies of its database in data/app/copies, and puts the newest back after a restore. A copy of the
+# live database could be half-written. The key that unlocks the saved keys is never in a backup.
+backupIgnore:
+  - data/secret/*
+  - data/app/app.db
+  - data/app/app.db-wal
+  - data/app/app.db-shm
+  - data/app/pictures/*
+  - data/app/copies/unfinished.db
+  - data/app/damaged-*
+submitter: MediaSleuthID
+submission: https://github.com/keenish27/mediasleuthid-umbrel
