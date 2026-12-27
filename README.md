@@ -18,8 +18,8 @@ processor. It is an early version: try it with copies of a few videos first.
 5. Open the app. Your browser warns once on each device, because Umbrel signs its own certificate. Continue only if the
    address is your own Umbrel's.
 6. Create the app's login. Umbrel may ask for its own password first, this once.
-7. Choose Input and Finished inside your folder, and enter your keys: a free
-   [TMDB](https://www.themoviedb.org/settings/api) key, and, for better matches, a free
+7. Use the suggested Input and Finished, which the app makes inside your folder, or choose others there. Then enter your
+   keys: a free [TMDB](https://www.themoviedb.org/settings/api) key, and, for better matches, a free
    [OpenSubtitles](https://www.opensubtitles.com/en/consumers) key.
 
 ## Good to know

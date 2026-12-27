@@ -24,7 +24,7 @@ environment:
       commas.
 category: media
 name: MediaSleuthID
-version: "0.1.0"
+version: "0.1.1"
 icon: https://raw.githubusercontent.com/keenish27/mediasleuthid-umbrel/main/mediasleuth-id/icon.png
 tagline: Gives ripped video files their proper names
 description: >-
@@ -40,7 +40,9 @@ description: >-
 
 
   Backups of your Umbrel hold the app's data, but not what unlocks your keys. After you restore one, enter the keys again.
-releaseNotes: ""
+releaseNotes: >-
+  The app now shows the name of the folder you picked, instead of "Videos". The setup and folder pages say which folders
+  the app makes, and that it sees nothing outside the folder you gave it.
 developer: MediaSleuthID
 website: https://github.com/keenish27/mediasleuthid-umbrel
 dependencies: []
