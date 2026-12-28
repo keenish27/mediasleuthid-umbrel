@@ -24,7 +24,7 @@ environment:
       commas.
 category: media
 name: MediaSleuthID
-version: "0.1.4"
+version: "0.1.5"
 icon: https://raw.githubusercontent.com/keenish27/mediasleuthid-umbrel/main/mediasleuth-id/icon.png
 tagline: Gives ripped video files their proper names
 description: >-
@@ -36,17 +36,22 @@ description: >-
   First, choose the folder with your videos in this app's settings on Umbrel. Then open the app and create its login.
 
 
+  Everything runs on your own Umbrel, one file at a time, and your videos never leave it. Listening to speech is the
+  heaviest part: it uses up to 2 processor cores and 2 GB of memory, and only for files without readable subtitles. On a
+  Raspberry Pi it can take a long time for each file. You can turn listening off in the app's Settings.
+
+
   You need a free TMDB key. A free OpenSubtitles key gives better matches. Both are saved encrypted on your Umbrel.
 
 
   Backups of your Umbrel hold the app's data, but not what unlocks your keys. After you restore one, enter the keys again.
 releaseNotes: >-
-  Home has a button to match all files again. Undo removes the folders it leaves empty in Finished. Pictures of moved
-  files come back after the history was cleared, and logs have a way back to the list.
+  The app now also runs on 64-bit ARM computers, such as a Raspberry Pi 4 or 5. It is slower there, and hasn't been tried
+  on a real Raspberry Pi yet. The store page says what the app does on your computer and what hardware it needs.
 
 
-  What the app saved about a file is cleared once the file has been gone for 90 days. Subtitles not used for 90 days are
-  cleared too, and can be downloaded again. Your videos and your history stay.
+  A file's page now says when subtitles couldn't be downloaded or were never compared, and that matching again skips
+  files you chose yourself.
 developer: MediaSleuthID
 website: https://github.com/keenish27/mediasleuthid-umbrel
 dependencies: []
