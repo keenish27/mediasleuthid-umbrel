@@ -24,7 +24,7 @@ environment:
       commas.
 category: media
 name: MediaSleuthID
-version: "0.1.3"
+version: "0.1.4"
 icon: https://raw.githubusercontent.com/keenish27/mediasleuthid-umbrel/main/mediasleuth-id/icon.png
 tagline: Gives ripped video files their proper names
 description: >-
@@ -41,11 +41,12 @@ description: >-
 
   Backups of your Umbrel hold the app's data, but not what unlocks your keys. After you restore one, enter the keys again.
 releaseNotes: >-
-  The show or movie being matched now stands out in the list, and its name stays at the top of the page. Tap the name to
-  go to it.
+  Home has a button to match all files again. Undo removes the folders it leaves empty in Finished. Pictures of moved
+  files come back after the history was cleared, and logs have a way back to the list.
 
 
-  Phones show what the app is doing too, and the count and the bar agree.
+  What the app saved about a file is cleared once the file has been gone for 90 days. Subtitles not used for 90 days are
+  cleared too, and can be downloaded again. Your videos and your history stay.
 developer: MediaSleuthID
 website: https://github.com/keenish27/mediasleuthid-umbrel
 dependencies: []
