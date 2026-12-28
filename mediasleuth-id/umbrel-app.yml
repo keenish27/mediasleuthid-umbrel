@@ -24,7 +24,7 @@ environment:
       commas.
 category: media
 name: MediaSleuthID
-version: "0.1.5"
+version: "0.1.6"
 icon: https://raw.githubusercontent.com/keenish27/mediasleuthid-umbrel/main/mediasleuth-id/icon.png
 tagline: Gives ripped video files their proper names
 description: >-
@@ -46,14 +46,17 @@ description: >-
 
   Backups of your Umbrel hold the app's data, but not what unlocks your keys. After you restore one, enter the keys again.
 releaseNotes: >-
-  The app now also runs on 64-bit ARM computers, such as a Raspberry Pi 4 or 5. It is slower there, and hasn't been tried
-  on a real Raspberry Pi yet. The store page says what the app does on your computer and what hardware it needs.
+  While files are matched, the page now shows the four parts of the work, which one is running, and a bar for the whole
+  match that never goes back. The browser tab has an icon and says what the app is doing.
 
 
-  A file's page now says when subtitles couldn't be downloaded or were never compared, and that matching again skips
-  files you chose yourself.
+  When the subtitle download limit is reached, the app says when you can match again, by your own clock, and tells you
+  once the limit has reset.
+
+
+  A match you haven't finished carries over: your matches, ticks and chosen episodes stay as they are.
 developer: MediaSleuthID
-website: https://github.com/keenish27/mediasleuthid-umbrel
+website: https://github.com/keenish27/MediaSleuthID
 dependencies: []
 repo: ""
 support: https://github.com/keenish27/mediasleuthid-umbrel/issues
@@ -77,4 +80,4 @@ backupIgnore:
   - data/app/copies/unfinished.db
   - data/app/damaged-*
 submitter: MediaSleuthID
-submission: https://github.com/keenish27/mediasleuthid-umbrel
+submission: https://github.com/keenish27/MediaSleuthID
