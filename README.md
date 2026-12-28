@@ -12,7 +12,8 @@ The work is done on your own Umbrel, and your videos never leave it. The app loo
 OpenSubtitles if you give it a key. It doesn't convert or change your videos. For each file it may:
 
 - **read the subtitles in the file**, which is light work;
-- **read the text on screen** in the first 5 minutes, which keeps the processor busy for a short while;
+- **read the text on screen** in the first 5 minutes, or up to 10 if the writer and director aren't named by then. That keeps the
+  processor busy for a short while;
 - **listen to what is said**, up to 2 hours of it, if the file has no subtitles it can read and the other clues didn't
   settle it. This is the heaviest part by far. You can turn it off in the app's Settings, under Matching.
 

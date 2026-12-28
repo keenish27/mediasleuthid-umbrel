@@ -24,7 +24,7 @@ environment:
       commas.
 category: media
 name: MediaSleuthID
-version: "0.1.7"
+version: "0.1.8"
 icon: https://raw.githubusercontent.com/keenish27/mediasleuthid-umbrel/main/mediasleuth-id/icon.png
 tagline: Gives ripped video files their proper names
 description: >-
@@ -46,14 +46,12 @@ description: >-
 
   Backups of your Umbrel hold the app's data, but not what unlocks your keys. After you restore one, enter the keys again.
 releaseNotes: >-
-  On computers with an Intel processor, reading the text on screen is several times faster. Other computers work as
-  before. The app now takes about 1.7 GB.
+  Fewer wrong matches when subtitles are numbered in another order than the episodes. The app now reads the screen until
+  it has seen who wrote and directed the episode, for up to 10 minutes of video. Files where it hasn't seen both are read
+  again once, so the first match can take longer.
 
 
-  When the last file has moved out of a folder in Input, the empty folder is removed. Undo brings it back.
-
-
-  The log of a match now says how long each part of the work took.
+  Security: nobody can fill the app's memory without signing in, and the app runs with fewer system privileges.
 developer: MediaSleuthID
 website: https://github.com/keenish27/MediaSleuthID
 dependencies: []
