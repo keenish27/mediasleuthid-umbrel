@@ -24,7 +24,7 @@ It works on one file at a time, and only after you press Match.
 |---|---|
 | Processor | 64-bit Intel or AMD, or 64-bit ARM such as a Raspberry Pi 4 or 5. The app uses 2 cores at most |
 | Memory | Under 100 MB while idle, often up to 1 GB while listening, and never more than 2 GB. We suggest a computer with at least 4 GB |
-| Space | About 1.5 GB for the app |
+| Space | About 1.7 GB for the app |
 
 **On a Raspberry Pi or another small computer** the results should be the same, but slower. Listening can take minutes for
 each file on a fast computer, and much longer on a small one, so a whole season may need a night. Other apps may
