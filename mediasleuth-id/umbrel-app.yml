@@ -24,7 +24,7 @@ environment:
       commas.
 category: media
 name: MediaSleuthID
-version: "0.1.13"
+version: "0.1.14"
 icon: https://raw.githubusercontent.com/keenish27/mediasleuthid-umbrel/main/mediasleuth-id/icon.png
 tagline: Gives ripped video files their proper names
 description: >-
@@ -46,15 +46,14 @@ description: >-
 
   Backups of your Umbrel hold the app's data, but not what unlocks your keys. After you restore one, enter the keys again.
 releaseNotes: >-
-  Movies keep their edition: a name with "Extended Edition" in it gets that label on its folder and file, the way Plex
-  reads it. You can type or change it in Edit match.
+  Home now says when names you checked on Fix names wait for you, until you rename them or press Stop reminding me.
 
 
-  Nicknames in the credits now count, so Jim on screen fits James on TMDB. Press Match again on a show to use this.
+  Fix names stops when a folder looks like a movie's, because it is only for TV shows. If the show TMDB finds has a very
+  different name from the folder, it asks you to choose the show.
 
 
-  When the evidence against a file's own episode number is weak and no other file claims that episode, the file keeps
-  its number, under Probably right.
+  The log now says when a file keeps its name although the app's best guess is another episode.
 developer: MediaSleuthID
 website: https://github.com/keenish27/MediaSleuthID
 dependencies: []
