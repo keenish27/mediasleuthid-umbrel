@@ -11,7 +11,7 @@ services:
       PROXY_AUTH_BLACKLIST: "/account"
 
   web:
-    image: ghcr.io/keenish27/mediasleuthid:0.1.10@sha256:46efc4164d50aab1bfe659c1175771b8a6f3b833df0bb4ef7c23974cfac46a84
+    image: ghcr.io/keenish27/mediasleuthid:0.1.11@sha256:058ebc7106e532272cecb5a0ab83f8f03f8ad99bce2534e9f34d299812090db8
     user: "1000:1000"
     init: true
     restart: on-failure
@@ -24,6 +24,7 @@ services:
       - no-new-privileges:true
     environment:
       MEDIASLEUTH_NAME: Umbrel
+      MEDIASLEUTH_GATEWAY: umbrel
       MEDIASLEUTH_HOSTS: ""
       TZ: Etc/UTC
     volumes:

@@ -6,6 +6,15 @@ then is the file moved to your library under its proper name. Moves can be undon
 This is a community app store with that one app. It needs umbrelOS 2.1 or later. It is an early version: try it with
 copies of a few videos first.
 
+| | |
+|---|---|
+| ![Five files on the Review page, each with its episode, how sure the app is, and why](mediasleuth-id/1.jpg) | ![The old name of each file beside its new name](mediasleuth-id/2.jpg) |
+| **Review:** each match, and why | **New names:** checked before anything moves |
+| ![Two swapped episodes on the Fix names page](mediasleuth-id/3.jpg) | ![History, with a button to undo each rename](mediasleuth-id/4.jpg) |
+| **Fix names:** for a library you already have | **History:** where you undo a move or rename |
+
+The shows in these pictures are made up.
+
 ## What it does on your computer
 
 The work is done on your own Umbrel, and your videos never leave it. The app looks up titles on TMDB, and subtitles on

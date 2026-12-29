@@ -24,7 +24,7 @@ environment:
       commas.
 category: media
 name: MediaSleuthID
-version: "0.1.10"
+version: "0.1.11"
 icon: https://raw.githubusercontent.com/keenish27/mediasleuthid-umbrel/main/mediasleuth-id/icon.png
 tagline: Gives ripped video files their proper names
 description: >-
@@ -46,12 +46,8 @@ description: >-
 
   Backups of your Umbrel hold the app's data, but not what unlocks your keys. After you restore one, enter the keys again.
 releaseNotes: >-
-  Fix names no longer asks about files that need nothing. When the app's best guess is the episode a file is already named
-  after, the file is listed as Probably right.
-
-
-  More matches are Strong: subtitles listed under the wrong episode no longer count against a file whose credits and own
-  subtitles agree.
+  Nothing changes in how you use the app on Umbrel. This version also runs without an Umbrel, on any Linux computer with
+  Docker, and there it makes its own secure connection.
 developer: MediaSleuthID
 website: https://github.com/keenish27/MediaSleuthID
 dependencies: []
@@ -60,7 +56,11 @@ support: https://github.com/keenish27/mediasleuthid-umbrel/issues
 port: 8484
 # The app sends plain http on to https, so that the password and the keys are never sent readable.
 requiresHttps: true
-gallery: []
+gallery:
+  - https://raw.githubusercontent.com/keenish27/mediasleuthid-umbrel/main/mediasleuth-id/1.jpg
+  - https://raw.githubusercontent.com/keenish27/mediasleuthid-umbrel/main/mediasleuth-id/2.jpg
+  - https://raw.githubusercontent.com/keenish27/mediasleuthid-umbrel/main/mediasleuth-id/3.jpg
+  - https://raw.githubusercontent.com/keenish27/mediasleuthid-umbrel/main/mediasleuth-id/4.jpg
 path: ""
 defaultUsername: ""
 defaultPassword: ""
