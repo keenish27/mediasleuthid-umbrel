@@ -24,7 +24,7 @@ environment:
       commas.
 category: media
 name: MediaSleuthID
-version: "0.1.11"
+version: "0.1.12"
 icon: https://raw.githubusercontent.com/keenish27/mediasleuthid-umbrel/main/mediasleuth-id/icon.png
 tagline: Gives ripped video files their proper names
 description: >-
@@ -46,8 +46,8 @@ description: >-
 
   Backups of your Umbrel hold the app's data, but not what unlocks your keys. After you restore one, enter the keys again.
 releaseNotes: >-
-  Nothing changes in how you use the app on Umbrel. This version also runs without an Umbrel, on any Linux computer with
-  Docker, and there it makes its own secure connection.
+  When a folder can't be opened, for example because you gave it another place, the app now lists the places you can
+  choose from. Before, Fix names led to an error page.
 developer: MediaSleuthID
 website: https://github.com/keenish27/MediaSleuthID
 dependencies: []
