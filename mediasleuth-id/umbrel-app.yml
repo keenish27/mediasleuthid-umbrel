@@ -24,7 +24,7 @@ environment:
       commas.
 category: media
 name: MediaSleuthID
-version: "0.1.8"
+version: "0.1.9"
 icon: https://raw.githubusercontent.com/keenish27/mediasleuthid-umbrel/main/mediasleuth-id/icon.png
 tagline: Gives ripped video files their proper names
 description: >-
@@ -46,12 +46,11 @@ description: >-
 
   Backups of your Umbrel hold the app's data, but not what unlocks your keys. After you restore one, enter the keys again.
 releaseNotes: >-
-  Fewer wrong matches when subtitles are numbered in another order than the episodes. The app now reads the screen until
-  it has seen who wrote and directed the episode, for up to 10 minutes of video. Files where it hasn't seen both are read
-  again once, so the first match can take longer.
+  More matches are Strong instead of Unsure. The app now understands the credit "Written and Directed by", and trusts the
+  credits on screen when known subtitles are numbered in another order than the episodes.
 
 
-  Security: nobody can fill the app's memory without signing in, and the app runs with fewer system privileges.
+  After this update, most later ones will be a much smaller download.
 developer: MediaSleuthID
 website: https://github.com/keenish27/MediaSleuthID
 dependencies: []
