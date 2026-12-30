@@ -11,12 +11,12 @@ services:
       PROXY_AUTH_BLACKLIST: "/account"
 
   web:
-    image: ghcr.io/keenish27/mediasleuthid:0.1.17@sha256:2506458e2c8bc01eb5656dfec0b6488e1e86e446fb4fcb66841fa7b40d73e0c9
+    image: ghcr.io/keenish27/mediasleuthid:0.1.18@sha256:279806bf63e02552f45409ec7e129ba2c12d83b1a41919ee84f46fdd96926647
     user: "1000:1000"
     init: true
     restart: on-failure
     stop_grace_period: 1m
-    cpus: 2
+    cpu_shares: 512  # half the usual, so other apps go first when the processor is busy
     mem_limit: 2g
     cap_drop:
       - ALL

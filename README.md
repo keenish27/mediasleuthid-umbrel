@@ -32,7 +32,7 @@ It works on one file at a time, and only after you press Match.
 
 | | |
 |---|---|
-| Processor | 64-bit Intel or AMD, or 64-bit ARM such as a Raspberry Pi 4 or 5. The app uses 2 cores at most |
+| Processor | 64-bit Intel or AMD, or 64-bit ARM such as a Raspberry Pi 4 or 5. Matching uses 2 cores at most, and gives way to other apps when the computer is busy |
 | Memory | Under 100 MB while idle, often up to 1 GB while listening, and never more than 2 GB. We suggest a computer with at least 4 GB |
 | Space | About 1.7 GB for the app |
 
