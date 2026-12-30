@@ -24,7 +24,7 @@ environment:
       commas.
 category: media
 name: MediaSleuthID
-version: "0.1.18"
+version: "0.1.19"
 icon: https://raw.githubusercontent.com/keenish27/mediasleuthid-umbrel/main/mediasleuth-id/icon.png
 tagline: Gives ripped video files their proper names
 description: >-
@@ -42,19 +42,22 @@ description: >-
   turn listening off in the app's Settings.
 
 
-  You need a free TMDB key. A free OpenSubtitles key gives better matches. Both are saved encrypted on your Umbrel.
+  You need a free TMDB key. A free OpenSubtitles key is optional. It helps most with movies, cartoons and older shows. Keys
+  are saved encrypted on your Umbrel. Subtitles for TV shows come from Subvault, which gets the show's TheTVDB number, season
+  and episode, never file names.
 
 
   Backups of your Umbrel hold the app's data, but not what unlocks your keys. After you restore one, enter the keys again.
 releaseNotes: >-
-  Pages stay quick while the app is matching. Matching still uses up to 2 processor cores, but no longer holds up the rest
-  of the app, and your other apps go first when the processor is busy.
+  TV shows now get subtitles from Subvault first. It is free and needs no key. Subvault gets the show's TheTVDB number,
+  season and episode, never file names. You can turn it off in Settings, under Subtitles.
 
 
-  Matching a show again takes less time, most of all for shows with many episodes.
+  An OpenSubtitles key is now optional. It is the backup for TV shows, so you use fewer of its daily downloads. Movies still
+  need it for subtitles. If you have entered a key, it stays.
 
 
-  Fixed: looking for subtitles by title stopped with "OpenSubtitles isn't responding". If you saw that, match the show again.
+  When subtitles are listed under the wrong episode, the app looks at more versions before it decides.
 developer: MediaSleuthID
 website: https://github.com/keenish27/MediaSleuthID
 dependencies: []

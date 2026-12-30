@@ -17,8 +17,9 @@ The shows in these pictures are made up.
 
 ## What it does on your computer
 
-The work is done on your own Umbrel, and your videos never leave it. The app looks up titles on TMDB, and subtitles on
-OpenSubtitles if you give it a key. It doesn't convert or change your videos. For each file it may:
+The work is done on your own Umbrel, and your videos never leave it. The app looks up titles on TMDB. It gets
+subtitles for TV shows from Subvault, which gets the show's TheTVDB number, season and episode, never file names. If you add
+a key, OpenSubtitles is the backup, and the source for movies. The app doesn't convert or change your videos. For each file it may:
 
 - **read the subtitles in the file**, which is light work;
 - **read the text on screen** in the first 5 minutes, or up to 10 if the writer and director aren't named by then. That keeps the
@@ -55,9 +56,10 @@ Intel one, but hasn't been tried on a real Raspberry Pi yet. If you try it, plea
    address is your own Umbrel's.
 6. Create the app's login. If you aren't signed in to Umbrel, it asks for its own password
    first, this once, so that nobody else can create the login.
-7. Use the suggested Input and Finished, which the app makes inside your folder, or choose others there. Then enter your
-   keys: a free [TMDB](https://www.themoviedb.org/settings/api) key, and, for better matches, a free
-   [OpenSubtitles](https://www.opensubtitles.com/en/consumers) key.
+7. Use the suggested Input and Finished, which the app makes inside your folder, or choose others there. Then enter a
+   free [TMDB](https://www.themoviedb.org/settings/api) key. A free
+   [OpenSubtitles](https://www.opensubtitles.com/en/consumers) key is optional. It helps most with movies, cartoons and
+   older shows.
 
 ## Good to know
 
