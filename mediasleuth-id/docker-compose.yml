@@ -11,7 +11,7 @@ services:
       PROXY_AUTH_BLACKLIST: "/account"
 
   web:
-    image: ghcr.io/keenish27/mediasleuthid:0.1.19@sha256:d0f090d8c012b2533229aa8009ef8d343e5bb0a166a76a655049f695c6496c31
+    image: ghcr.io/keenish27/mediasleuthid:0.1.20@sha256:76b8380b3d9749faff0112977c7eedf0d5fc121776c0cb5c8ddcbf66a0ad78a9
     user: "1000:1000"
     init: true
     restart: on-failure

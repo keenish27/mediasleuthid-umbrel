@@ -24,7 +24,7 @@ environment:
       commas.
 category: media
 name: MediaSleuthID
-version: "0.1.19"
+version: "0.1.20"
 icon: https://raw.githubusercontent.com/keenish27/mediasleuthid-umbrel/main/mediasleuth-id/icon.png
 tagline: Gives ripped video files their proper names
 description: >-
@@ -49,15 +49,12 @@ description: >-
 
   Backups of your Umbrel hold the app's data, but not what unlocks your keys. After you restore one, enter the keys again.
 releaseNotes: >-
-  TV shows now get subtitles from Subvault first. It is free and needs no key. Subvault gets the show's TheTVDB number,
-  season and episode, never file names. You can turn it off in Settings, under Subtitles.
+  Fixed: two neighboring episodes could be named the wrong way round and marked Strong, when several subtitle releases had
+  them swapped. If you matched a show with 0.1.19, match it again before you rename its files.
 
 
-  An OpenSubtitles key is now optional. It is the backup for TV shows, so you use fewer of its daily downloads. Movies still
-  need it for subtitles. If you have entered a key, it stays.
-
-
-  When subtitles are listed under the wrong episode, the app looks at more versions before it decides.
+  When subtitles for an episode contradict each other, the app now gets every listed version, up to five, before it decides.
+  It then says Likely at most, unless the credits, the title or the summary agree. If it's a tie, it says Unsure.
 developer: MediaSleuthID
 website: https://github.com/keenish27/MediaSleuthID
 dependencies: []
