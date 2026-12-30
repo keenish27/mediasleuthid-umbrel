@@ -24,7 +24,7 @@ environment:
       commas.
 category: media
 name: MediaSleuthID
-version: "0.1.20"
+version: "0.1.21"
 icon: https://raw.githubusercontent.com/keenish27/mediasleuthid-umbrel/main/mediasleuth-id/icon.png
 tagline: Gives ripped video files their proper names
 description: >-
@@ -49,12 +49,15 @@ description: >-
 
   Backups of your Umbrel hold the app's data, but not what unlocks your keys. After you restore one, enter the keys again.
 releaseNotes: >-
-  Fixed: two neighboring episodes could be named the wrong way round and marked Strong, when several subtitle releases had
-  them swapped. If you matched a show with 0.1.19, match it again before you rename its files.
+  Match again is now above the files, so long shows need no scrolling. The checkboxes also keep working when a matched show
+  gets new files.
 
 
-  When subtitles for an episode contradict each other, the app now gets every listed version, up to five, before it decides.
-  It then says Likely at most, unless the credits, the title or the summary agree. If it's a tie, it says Unsure.
+  When two episodes have each other's subtitles, the app now asks OpenSubtitles about both, not only one. More of them come
+  out as Likely instead of Unsure. This needs an OpenSubtitles key.
+
+
+  Home is tidier when nothing is waiting, and small flaws in all three looks are fixed.
 developer: MediaSleuthID
 website: https://github.com/keenish27/MediaSleuthID
 dependencies: []
