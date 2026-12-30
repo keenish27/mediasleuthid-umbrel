@@ -24,7 +24,7 @@ environment:
       commas.
 category: media
 name: MediaSleuthID
-version: "0.1.14"
+version: "0.1.15"
 icon: https://raw.githubusercontent.com/keenish27/mediasleuthid-umbrel/main/mediasleuth-id/icon.png
 tagline: Gives ripped video files their proper names
 description: >-
@@ -46,14 +46,12 @@ description: >-
 
   Backups of your Umbrel hold the app's data, but not what unlocks your keys. After you restore one, enter the keys again.
 releaseNotes: >-
-  Home now says when names you checked on Fix names wait for you, until you rename them or press Stop reminding me.
+  Home and Settings now say how many subtitle downloads you have left and, once OpenSubtitles has said so, when the limit
+  resets.
 
 
-  Fix names stops when a folder looks like a movie's, because it is only for TV shows. If the show TMDB finds has a very
-  different name from the folder, it asks you to choose the show.
-
-
-  The log now says when a file keeps its name although the app's best guess is another episode.
+  If your OpenSubtitles key works without a login, the number appears after the first download. With a login, the app can
+  check it without using a download.
 developer: MediaSleuthID
 website: https://github.com/keenish27/MediaSleuthID
 dependencies: []
