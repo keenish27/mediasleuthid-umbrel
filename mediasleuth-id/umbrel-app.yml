@@ -24,7 +24,7 @@ environment:
       commas.
 category: media
 name: MediaSleuthID
-version: "0.1.16"
+version: "0.1.17"
 icon: https://raw.githubusercontent.com/keenish27/mediasleuthid-umbrel/main/mediasleuth-id/icon.png
 tagline: Gives ripped video files their proper names
 description: >-
@@ -46,16 +46,14 @@ description: >-
 
   Backups of your Umbrel hold the app's data, but not what unlocks your keys. After you restore one, enter the keys again.
 releaseNotes: >-
-  Better matches when OpenSubtitles numbers a show's episodes in another order than TMDB, such as cartoons with two
-  stories in each half hour. The app now goes by the title in a subtitle file's name, and can look for subtitles by title.
+  History opens faster when your videos are on a slow drive. The app asks the drive for much less, and doesn't wait for it
+  again each time you open a group.
 
 
-  History keeps its groups closed until you open one, so older ones are easier to reach.
+  Pages no longer wait while pictures are being read from many videos.
 
 
-  Clearer pages: Fix names explains its steps and keeps to the show being matched, and Edit match says why a clue didn't
-  help. The main buttons are orange in every look, and red now only means something can't be undone. Empty pages have
-  pictures of their own.
+  Opening a group in History no longer draws a box around its heading.
 developer: MediaSleuthID
 website: https://github.com/keenish27/MediaSleuthID
 dependencies: []
