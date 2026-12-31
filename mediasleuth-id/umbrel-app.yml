@@ -24,7 +24,7 @@ environment:
       commas.
 category: media
 name: MediaSleuthID
-version: "0.1.27"
+version: "0.1.28"
 icon: https://raw.githubusercontent.com/keenish27/mediasleuthid-umbrel/main/mediasleuth-id/icon.png
 tagline: Gives ripped video files their proper names
 description: >-
@@ -49,23 +49,17 @@ description: >-
 
   Backups of your Umbrel hold the app's data, but not what unlocks your keys. After you restore one, enter the keys again.
 releaseNotes: >-
-  You can now choose how files are named: for Plex, for Jellyfin, or by a pattern of your own. Look for Naming pattern in
-  Settings. If you change nothing, your files keep getting Plex names.
+  Building your own naming pattern is easier. In Settings, under Naming pattern, "Build my pattern" now opens the builder
+  directly, so you no longer have to press Save first.
 
 
-  For your own pattern, you put keywords such as {title} and {year} where you want them, and the page shows the names you
-  get. An episode's name always holds its number, such as S01E01, and the TV Shows and Movies folders keep their names.
+  In the builder, the keywords are now buttons right under the box, and the names you get come after them. On a phone you
+  scroll much less. What each keyword means is still on the page.
 
 
-  A new pattern is for files you approve from then on. For shows you already have, Fix names suggests the new names, one show
-  at a time. It changes file names, not folders. Movies already in Finished keep their names.
-
-
-  Jellyfin's names and patterns of your own are new, and have not been tried in a real library yet. Try one show or movie
-  first.
-
-
-  When you choose another Finished folder, the app now says that videos in the old one stay there.
+  New in 0.1.27: choose how files are named, for Plex, for Jellyfin, or by a pattern of your own. If you change nothing, your
+  files keep getting Plex names. Jellyfin's names and patterns of your own have not been tried in a real library yet, so try
+  one show or movie first.
 developer: MediaSleuthID
 website: https://github.com/keenish27/MediaSleuthID
 dependencies: []
