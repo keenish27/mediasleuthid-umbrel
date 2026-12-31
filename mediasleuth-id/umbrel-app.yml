@@ -24,7 +24,7 @@ environment:
       commas.
 category: media
 name: MediaSleuthID
-version: "0.1.24"
+version: "0.1.25"
 icon: https://raw.githubusercontent.com/keenish27/mediasleuthid-umbrel/main/mediasleuth-id/icon.png
 tagline: Gives ripped video files their proper names
 description: >-
@@ -49,14 +49,14 @@ description: >-
 
   Backups of your Umbrel hold the app's data, but not what unlocks your keys. After you restore one, enter the keys again.
 releaseNotes: >-
-  Fix names now shows what changes in a name. When the episode is right but its name is written differently, the words that
-  change are marked in both names, and a short note says what kind of change it is, such as only capital letters.
+  The app now recognizes an episode that is split over two files, such as a long finale. It offers to name them pt1 and pt2,
+  so that Plex shows one episode. They are never included for you.
 
 
-  The page before renaming has the same marks, for subtitle files too.
+  To mark the parts yourself, or to change their order, press Edit match and choose "This is one part of the episode".
 
 
-  A file with the right name in the wrong season folder now says that only its folder changes.
+  If two files of a show stayed "Same episode as" each other, match the show again after this update.
 developer: MediaSleuthID
 website: https://github.com/keenish27/MediaSleuthID
 dependencies: []
