@@ -24,7 +24,7 @@ environment:
       commas.
 category: media
 name: MediaSleuthID
-version: "0.1.28"
+version: "0.1.29"
 icon: https://raw.githubusercontent.com/keenish27/mediasleuthid-umbrel/main/mediasleuth-id/icon.png
 tagline: Gives ripped video files their proper names
 description: >-
@@ -49,17 +49,16 @@ description: >-
 
   Backups of your Umbrel hold the app's data, but not what unlocks your keys. After you restore one, enter the keys again.
 releaseNotes: >-
-  Building your own naming pattern is easier. In Settings, under Naming pattern, "Build my pattern" now opens the builder
-  directly, so you no longer have to press Save first.
+  Choosing an episode yourself takes much less scrolling. The episodes closest to the number in the file's name now come
+  first. Episodes that your other files already have are in a group of their own at the end, "Probably not these", and each
+  says which file has it. You can still choose one of those.
 
 
-  In the builder, the keywords are now buttons right under the box, and the names you get come after them. On a phone you
-  scroll much less. What each keyword means is still on the page.
+  If another file is about to give up its number for a better match, and no other file needs that number, it is at the top of
+  the list.
 
 
-  New in 0.1.27: choose how files are named, for Plex, for Jellyfin, or by a pattern of your own. If you change nothing, your
-  files keep getting Plex names. Jellyfin's names and patterns of your own have not been tried in a real library yet, so try
-  one show or movie first.
+  Fix names now also tells you when two files are matched to the same episode, as Review already did.
 developer: MediaSleuthID
 website: https://github.com/keenish27/MediaSleuthID
 dependencies: []
